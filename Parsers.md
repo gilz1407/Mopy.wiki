@@ -15,4 +15,4 @@ Consist of four functions:
 1. GetCsvLinesAsList
 2. GetCsvLinesAsDictionary
 3. GetColByName
-4. GetDataDrivenFormat
+4. GetDataDrivenFormat - convert csv file into accepted format for pytest's data driven.

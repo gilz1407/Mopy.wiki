@@ -20,4 +20,4 @@ In order to add new request  ->  add it to requests.json according to the mandat
 ## Edit request parameters dynamically
 
 Create new instance of the request's class.
-Call specific functions that change fields on Json.
+Call specific functions that change fields on Json file.
